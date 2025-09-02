@@ -1,0 +1,1 @@
+The Penguins dataset EDA explores different penguin species (Adelie, Chinstrap, Gentoo) by analyzing features like bill length, flipper length, body mass, and sex. The goal is to identify patterns, compare species, and understand relationships between variables for better biological and ecological insights.
